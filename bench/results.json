@@ -1,0 +1,49 @@
+{
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "clients": 22,
+  "worktrees": 4,
+  "inputs": "Synthetic Antigravity CLI status JSON; no transcript.",
+  "phases": {
+    "cold": {
+      "calls": 22,
+      "mean_cpu_ms": 40.79,
+      "median_wall_ms": 109.68,
+      "p95_wall_ms": 248.792,
+      "all_outputs_valid": true
+    },
+    "warm": {
+      "calls": 110,
+      "mean_cpu_ms": 28.136,
+      "median_wall_ms": 77.835,
+      "p95_wall_ms": 123.558,
+      "all_outputs_valid": true
+    },
+    "expired": {
+      "calls": 22,
+      "mean_cpu_ms": 51.227,
+      "median_wall_ms": 108.553,
+      "p95_wall_ms": 203.36,
+      "all_outputs_valid": true
+    }
+  },
+  "batch_wall_ms": {
+    "cold": [
+      256.21
+    ],
+    "warm": [
+      110.09,
+      110.82,
+      139.72,
+      106.79,
+      96.98
+    ],
+    "expired": [
+      208.62
+    ]
+  },
+  "warm_helper_calls_per_request": {
+    "jq": 1
+  },
+  "runtime_sha256": "bd7e10b147101f148f3d4e6354ccbb5a7d137880a898618a67cb880248f8c145",
+  "runtime_unchanged_during_measurement": true
+}
